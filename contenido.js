@@ -27,7 +27,7 @@ const AJUSTES = {
     "¡Croac! Te traigo un beso de Eduth.",
     "Prietito, toma agüita.",
     "Croac croac. (Traducción: te extraña.)",
-    "Yo tampoco sabo español, solo croac.",
+    "Aldo sí sabe español. La que no sabe soy yo, solo croac.",
     "Ojitos dormilones, ¿ya dormiste bien?",
     "Salté muchos kilómetros para verte."
   ],
@@ -73,13 +73,14 @@ const SOBRES = [
     texto: "Ser valiente no es no tener miedo. Es ir con todo y miedo.\n\nNo mires el camino completo, nada más el siguiente paso. Cuando lo des, miras el que sigue.\n\nSi sale bien, lo celebramos. Si sale mal, me llamas y pensamos juntos qué sigue. En las dos estoy yo, aunque sea del otro lado del teléfono." },
 
   { id: "reir", cuando: "necesites reírte", color: "mostaza", timbre: "sol", saludo: "No sabo kid",
-    texto: "Llegó la hora de tu examen de español. No estudiaste, ya sé. No importa: aquí nadie reprueba.",
+    texto: "Llegó la hora de tu examen de español. Ya sé que sí sabes, y muy bien. Lo de “No sabo kid” es puro cariño. Pero me gusta presumirte, así que demuéstralo.",
     extra: { tipo: "lista", boton: "Siguiente pregunta", items: [
-      "¿Se dice “no sabo” o “no sé”? En esta relación se aceptan las dos.",
-      "“Rompido”: dícese de mi corazón cuando me dejas en visto.",
-      "Conjuga el verbo querer: yo te quiero, tú me quieres, y ellos que se busquen a alguien.",
-      "¿Qué le dice un techo a otro? Techo de menos. (Si no le entendiste, te lo explico con besos cuando te vea.)",
-      "Calificación final: 10. El profe tiene favoritos."
+      "Pregunta 1. Completa la oración: “Eduth está bien ______ de Aldo”. Pista: empieza con “enamora” y no tiene cura.",
+      "Pregunta 2. Escribe un sinónimo de “guapo”. Respuesta correcta: Aldo. También se acepta Prietito.",
+      "Pregunta 3. ¿“Te extraño” está en presente, pasado o futuro? En presente. Todo el día, todos los días.",
+      "Pregunta 4. ¿“Ahorita te marco” significa en cinco minutos, en dos horas o ya me quedé dormido? Con esos Ojitos dormilones, la tercera.",
+      "Pregunta 5. Conjuga el verbo querer: yo te quiero, tú me quieres, y ellos que se busquen a alguien.",
+      "Calificación final: 10, con mención honorífica. Tu premio es un beso, pero se entrega en persona."
     ] } },
 
   { id: "logro", cuando: "algo te salga bien", color: "lila", timbre: "globo", saludo: "No sabo kid",
