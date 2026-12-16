@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Ábrelo cuando…</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Shrikhand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <main>
+    <header>
+      <h1><span id="nombre"></span> <span class="linea">ábrelo cuando…</span></h1>
+      <p id="intro"></p>
+      <p id="contador"></p>
+      <div id="cancion"></div>
+    </header>
+    <section id="casetes" aria-label="Casetes"></section>
+    <div id="mes">
+      <button id="ranita" type="button" aria-label="Tocar a la ranita"></button>
+      <p id="globito" role="status"></p>
+    </div>
+    <section id="pasados" aria-label="Cartas de los meses pasados"></section>
+    <section id="sobres" aria-label="Sobres"></section>
+  </main>
+
+  <dialog id="lectura" aria-labelledby="carta-titulo">
+    <div class="dorso" aria-hidden="true"><div class="solapa"></div><div class="sello-cera"></div></div>
+    <article class="carta">
+      <h2 id="carta-titulo" tabindex="-1"></h2>
+      <div id="carta-texto"></div>
+      <div id="carta-extra"></div>
+      <p id="carta-firma"></p>
+      <button id="cerrar" type="button">Guardar la carta</button>
+    </article>
+  </dialog>
+
+  <script src="contenido.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
